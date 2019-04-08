@@ -1,1 +1,1 @@
-Welcome to the repour wiki!
+[Changelog](https://github.com/project-ncl/repour/wiki/Changelog)
