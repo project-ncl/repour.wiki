@@ -16,9 +16,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - [NCL-3872] `/pull` endpoint and tests
 
-## [1.4.x-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+## [1.6.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 ### Added
-- Section
+- [NCL-4650] Commit id to the result for the `/adjust` endpoint
 
 ## [1.4.5] - 2019-03-04
 ### Fixed
