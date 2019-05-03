@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [1.6.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 ### Added
 - [NCL-4650] Commit id to the result for the `/adjust` endpoint
+- [NCL-4579] Log time in Repour websocket logs
 
 ## [1.4.5] - 2019-03-04
 ### Fixed
