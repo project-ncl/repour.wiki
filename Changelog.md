@@ -20,7 +20,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 - [NCL-4690] Support for NPM and Gradle
 
-## [1.6.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+## [1.6.0] - 2019-05-15
 ### Added
 - [NCL-4650] Commit id to the result for the `/adjust` endpoint
 - [NCL-4579] Log time in Repour websocket logs
