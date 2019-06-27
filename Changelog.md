@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - [NCL-3872] `/pull` endpoint and tests
 
-### [1.7.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+### [1.7.0] - 2019-06-26
 ### Added
 - [NCL-4690] Support for NPM and Gradle
 
