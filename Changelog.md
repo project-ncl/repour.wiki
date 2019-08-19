@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [1.7.1] - UNRELEASED
 ### Changed
+- [NCL-5064] Make Repour read the '-f' option as well as the '--file=' for PME params
 - [NCL-5057] Use system gradle if `./gradlew` not present
 
 ## [1.7.0] - 2019-06-26
