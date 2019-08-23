@@ -17,6 +17,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-3872] `/pull` endpoint and tests
 
 ## [1.7.1] - UNRELEASED
+### Added
+- [NCL-4974] Repour endpoints, and CPU, Memory consumption are now monitored. There is support for Prometheus and Graphite
 ### Changed
 - [NCL-5064] Make Repour read the '-f' option as well as the '--file=' for PME params
 - [NCL-5057] Use system gradle if `./gradlew` not present
