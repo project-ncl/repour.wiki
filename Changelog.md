@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4585] Support for alignment using Gradle analyze init plugin for Gradle projects
 - [NCL-4250] Python >= 3.5 support
 
+### Changed
+- [NCL-4888] Change `EXECUTION_ROOT_NAME` parameter name to: `BREW_BUILD_NAME`
+
 ### Removed
 - [NCL-3872] `/pull` endpoint and tests
 
