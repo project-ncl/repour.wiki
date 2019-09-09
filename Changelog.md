@@ -19,7 +19,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - [NCL-3872] `/pull` endpoint and tests
 
-## [1.7.1] - UNRELEASED
+## [1.7.2] - UNRELEASED
+
+## [1.7.1]
 ### Added
 - [NCL-4974] Repour endpoints, and CPU, Memory consumption are now monitored. There is support for Prometheus and Graphite
 ### Changed
