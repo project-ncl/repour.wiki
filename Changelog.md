@@ -19,7 +19,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - [NCL-3872] `/pull` endpoint and tests
 
-## [1.7.2] - UNRELEASED
+## [1.7.3] - UNRELEASED
+### Added
+- [NCL-5158] Allow user to specify JVM version for Gradle manipulation via extra parameter '-DRepour_Java=<version>'
+
+## [1.7.2] - 2019-09-20
+### Fixed
+- [NCL-5178] Properly parse pom.xml if no namespace specified in it
 
 ## [1.7.1] - 2019-09-12
 ### Added
@@ -27,6 +33,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Changed
 - [NCL-5064] Make Repour read the '-f' option as well as the '--file=' for PME params
 - [NCL-5057] Use system gradle if `./gradlew` not present
+
+## [1.7.0.1] - 2019-09-20
+### Fixed
+- [NCL-5178] Properly parse pom.xml if no namespace specified in it
 
 ## [1.7.0] - 2019-06-26
 ### Added
