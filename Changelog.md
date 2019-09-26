@@ -22,6 +22,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [1.7.3.1] - UNRELEASED
 ### Fixed
 - [NCL-5173] Repour gets confused when branch name is the same as a file in tree
+             Must be used with a recent version of Git (Git 2.18.1)
 
 ## [1.7.3] - 2019-09-20
 ### Added
