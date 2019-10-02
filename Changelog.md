@@ -21,6 +21,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [1.7.4] - UNRELEASED
 
+## [1.7.3.2] - 2019-10-02
+### Added
+- [NCL-5225] Print adjust command used without parantheses and square brackets. This helps with running the same command locally
 
 ## [1.7.3.1] - 2019-09-26
 ### Fixed
