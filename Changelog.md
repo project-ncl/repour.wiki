@@ -24,6 +24,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Changed
 - [NCL-5224] Gradle alignment: don't store the analyzer-init.gradle inside the aligned project git repository. There could be unintended side-effects on the build side otherwise. Thanks to Nick Cross (@rnc) for pointing this out!
 - [NCL-3579] Enable Kafka logging
+- [NCL-5333] Gradle: Use new Gradle manipulator CLI
 - Print Java version used in logs during alignment
 
 ## [1.7.4] - 2019-10-10
