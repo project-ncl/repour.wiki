@@ -28,6 +28,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Print Java version used in logs during alignment
 - [NCL-5393] PME: Switch maven central url to https
 
+## [1.7.4.2] - 2020-01-21
+### Fixed
+- [NCL-5393] Switch maven central url to https
+
 ## [1.7.4] - 2019-10-10
 ### Fixed
 - Make PME alignment also take into account the `-DRepour_Java` option
