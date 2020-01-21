@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-3579] Enable Kafka logging
 - [NCL-5333] Gradle: Use new Gradle manipulator CLI
 - Print Java version used in logs during alignment
+- [NCL-5393] PME: Switch maven central url to https
 
 ## [1.7.4] - 2019-10-10
 ### Fixed
