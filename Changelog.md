@@ -21,6 +21,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-3872] `/pull` endpoint and tests
 
 ## [1.8.0] - UNRELEASED
+### Added
+- [NCL-5450] Build metrics for SCM clone and Alignment sent to Kafka for adjust
+
 ### Changed
 - [NCL-5224] Gradle alignment: don't store the analyzer-init.gradle inside the aligned project git repository. There could be unintended side-effects on the build side otherwise. Thanks to Nick Cross (@rnc) for pointing this out!
 - [NCL-3579] Enable Kafka logging
