@@ -30,6 +30,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-5333] Gradle: Use new Gradle manipulator CLI
 - Print Java version used in logs during alignment
 - [NCL-5393] PME: Switch maven central url to https
+- [NCL-5488] Log error on git push with tags
 
 ## [1.7.4.2] - 2020-01-21
 ### Fixed
