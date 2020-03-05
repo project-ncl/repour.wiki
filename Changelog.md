@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-5067] Pass log-context around to PME*, and Maitai
 ### Changed
 - [NCL-4888] Change `EXECUTION_ROOT_NAME` parameter name to: `BREW_BUILD_NAME`
+- [NCL-5504] Change `CUSTOM_PROJECT_MANIPULATOR_PARAMETERS` and `CUSTOM_PME_PARAMETER` to `ALIGNMENT_PARAMETERS`
 
 ### Removed
 - [NCL-3872] `/pull` endpoint and tests
