@@ -21,7 +21,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - [NCL-3872] `/pull` endpoint and tests
 
-## [1.8.0] - UNRELEASED
+## [1.8.0]
 ### Added
 - [NCL-5450] Build metrics for SCM clone and Alignment sent to Kafka for adjust
 
