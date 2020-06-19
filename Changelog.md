@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4255] Sync everything on the `/clone` endpoint if the internal repository is 'new'
 - [NCL-3793] Support for alignment using project-manipulator for NPM projects
 - [NCL-4585] Support for alignment using Gradle analyze init plugin for Gradle projects
-- [NCL-4250] Python >= 3.5 support
+- [NCL-4250] Python >= 3.5 support, switch to using `poetry` as our build system
 - [NCL-5123] Handle the new manipulation.json file produced by [pom-manip-ext](https://release-engineering.github.io/pom-manipulation-ext/)
 - [NCL-5067] Pass log-context around to PME*, and Maitai
 - [NCL-5090] Added validation of urls used in alignment should only contain the authorized url. The latter is specifed in the config with: `adjust_authorized_url` key
