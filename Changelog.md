@@ -22,6 +22,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Removed
 - [NCL-3872] `/pull` endpoint and tests
 
+## [1.8.2] - 2020-07-08
+
+### Changed
+- [NCLSUP-62] Explicitly add file 'gradle/gme-repos.gradle'
+
 ## [1.8.1] - 2020-07-07
 
 ### Changed
