@@ -20,6 +20,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-5067] Pass log-context around to PME*, and Maitai
 - [NCL-5090] Added validation of urls used in alignment should only contain the authorized url. The latter is specifed in the config with: `adjust_authorized_url` key
 - [NCL-5884] Use default alignment parameters from PNC's build config
+- [NCL-5919] Add temporary builds processing for NPM versioning strategies
+
 ### Changed
 - [NCL-4888] Change `EXECUTION_ROOT_NAME` parameter name to: `BREW_BUILD_NAME`
 - [NCL-5504] Change `CUSTOM_PROJECT_MANIPULATOR_PARAMETERS` and `CUSTOM_PME_PARAMETER` to `ALIGNMENT_PARAMETERS`
