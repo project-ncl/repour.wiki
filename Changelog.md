@@ -6,9 +6,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [2.1.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 ### Added
-- [NCL-5839] Support for git submodules
 
-## [2.0.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+
+## [2.0.0] - 2020-08-27
 ### Added
 - [NCL-4120] Repour dev mode is added! It'll help with preventing tag collision
              when syncing between internal repositories during testing
@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-5090] Added validation of urls used in alignment should only contain the authorized url. The latter is specifed in the config with: `adjust_authorized_url` key
 - [NCL-5884] Use default alignment parameters from PNC's build config
 - [NCL-5919] Add temporary builds processing for NPM versioning strategies
+- [NCL-5839] Support for git submodules
 
 ### Changed
 - [NCL-4888] Change `EXECUTION_ROOT_NAME` parameter name to: `BREW_BUILD_NAME`
