@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [2.1.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 ### Added
 
+## [2.0.1-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+### Fixed
+- [NCL-6009] Missing import causing a crash when using timestamp in project_manipulator_provider
 
 ## [2.0.0] - 2020-08-27
 ### Added
