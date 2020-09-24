@@ -7,7 +7,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [2.1.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 ### Added
 
-## [2.0.2-UNRELEASED]
+## [2.0.3-UNRELEASED]
+### Fixed
+
+## [2.0.2] - 2020-09-24
 ### Fixed
 - [NCLSUP-138] Properly parse the '--target' flag in ALIGNMENT_PARAMETERS
 
