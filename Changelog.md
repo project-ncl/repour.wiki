@@ -8,7 +8,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 
 ## [2.0.2-UNRELEASED]
-
+### Fixed
+- [NCLSUP-138] Properly parse the '--target' flag in ALIGNMENT_PARAMETERS
 
 ## [2.0.1] - 2020-09-01
 ### Fixed
