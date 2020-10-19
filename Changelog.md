@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [2.1.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 ### Added
 
-## [2.0.3-UNRELEASED]
+## [2.0.3] - 2020-10-19
 ### Changed
 - [NCL-6168] Update alignment params processing order to not let users overwrite the constant params
 
