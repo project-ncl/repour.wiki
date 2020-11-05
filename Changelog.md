@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 - [NCL-5414] Add internal-scm endpoint
 
+### Fixed
+- [Gradle] Don't fail if alignment disabled
+
 ## [2.0.3] - 2020-10-19
 ### Changed
 - [NCL-6168] Update alignment params processing order to not let users overwrite the constant params
