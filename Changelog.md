@@ -7,9 +7,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [2.1.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 ### Added
 - [NCL-5414] Add internal-scm endpoint
-
+- [NCLSUP-181] Fail if folder for alignment doesn't exist
 ### Fixed
 - [Gradle] Don't fail if alignment disabled
+
+## [2.0.4-UNRELEASED] - 
+### Added
+- [NCLSUP-181] Fail if folder for alignment doesn't exist
 
 ## [2.0.3] - 2020-10-19
 ### Changed
