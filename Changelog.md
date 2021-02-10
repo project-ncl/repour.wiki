@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Fixed
 - [NCLSUP-225] Just let kafka logging fail if it can't talk to the kafka server
+- [NCLSUP-212] Improve logging of alignment logging
 
 ## [2.0.3] - 2020-10-19
 ### Changed
