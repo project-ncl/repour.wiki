@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-5414] Add internal-scm endpoint
 - [NCLSUP-181] Fail if folder for alignment doesn't exist
 - [NCL-6359] Add managedsvc suffix when running service builds
+- [NCL-6553] Adapt to PME 4.3 and GME 2.7 new file output alignmentReport.json
+
 ### Fixed
 - [Gradle] Don't fail if alignment disabled
 - [NCLSUP-225] Just let kafka logging fail if it can't talk to the kafka server
