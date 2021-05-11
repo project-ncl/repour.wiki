@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-5414] Add internal-scm endpoint
 - [NCLSUP-181] Fail if folder for alignment doesn't exist
 - [NCL-6359] Add managedsvc suffix when running service builds
-
+- [NCL-6165] Pass the build alignment mode to manipulation tools
 
 ## [2.0.6-UNRELEASED]
 ### Added
