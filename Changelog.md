@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [2.2.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 
-## [2.1.1-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+## [2.1.2-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+
+## [2.1.1] - 2021-09-13
 
 ### Added
 - [NCLSUP-439] Support alignment from a merge-request 
