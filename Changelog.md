@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 
 ## [2.2.0-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+### Fixed
+- [NCLSUP-269] treat broken git-submodules repos as FAILED
 
 ## [2.1.2-UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 
