@@ -26,9 +26,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-6359] Add managedsvc suffix when running service builds
 - [NCL-6165] Pass the build alignment mode to manipulation tools
 
-## [2.0.6-UNRELEASED]
-### Added
-
 ## [2.0.5] - 2021-05-06
 ### Added
 - [NCL-6553] Adapt to PME 4.3 and GME 2.7 new file output alignmentReport.json
