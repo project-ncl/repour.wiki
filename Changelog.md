@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 
+## [2.3.0] - 2022-02-17
+### Added
+- [NCL-6905] Set DA mode based on alignmentPreference option
+- [NCL-6905] Add alignmentPreference field in the adjust endpoint
+- [NCL-6564] Set custom logging format when process running
+- Upgrade to Python 3.8
+- Usual version bumps for dependencies
+
 ## [2.2.1] - 2021-11-18
 ### Fixed
 - Remove forgotten misleading log
