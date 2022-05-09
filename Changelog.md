@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [UNRELEASED] - \<yyyy>-\<mm>-\<dd>
 
+## [2.3.1] - 2022-05-09
+### Fixed
+- [NCL-7055] git-external-to-internal fails when URL ends with '/'
+
 ## [2.3.0] - 2022-02-17
 ### Added
 - [NCL-6905] Set DA mode based on alignmentPreference option
