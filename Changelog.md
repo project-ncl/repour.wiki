@@ -4,7 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## [UNRELEASED] - \<yyyy>-\<mm>-\<dd>
+## [2.3.2 - 2.3.3] - 2022-06-30
+### Added
+- [NCL-7150] Repour now logs in JSON format
+- [NCL-7150] Kafka 'level' log key now standardized to 'level'
+- 2.3.2 missed one commit that was needed, hence the 2.3.3 release
 
 ## [2.3.1] - 2022-05-09
 ### Fixed
