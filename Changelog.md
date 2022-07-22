@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [2.3.5] - 2022-07-22
+### Added
+- Allow configuration of the Kafka connection idle timeout
+
 ## [2.3.4] - 2022-07-20
 ### Added
 - [NCL-7142] Add support for kafka auth using SASL
