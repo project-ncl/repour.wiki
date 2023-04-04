@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [2.4.3] - 2023-03-31
 ### Added
 - [NCLSUP-788] Print commit id of synced repo
+- [NCLSUP-830] Detect push tag collision
 
 ## [2.4.2] - 2023-01-30
 ### Added
