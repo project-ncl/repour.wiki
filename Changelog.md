@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [2.5.1] - 2023-06-21
+### Added
+- Ability to specify Kafka SASL_MECHANISM
+
+## [2.5.0] - 2023-05-17
+### Added
+- Otel support
+- Dependency updates
+
+## [2.4.5] - 2023-06-21
+### Added
+- Ability to specify Kafka SASL_MECHANISM
+
 ## [2.4.4] - 2023-04-03
 ### Fixed
 - Fixed a bug from the cherry-pick of the commit for NCLSUP-788
