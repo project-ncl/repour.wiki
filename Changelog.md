@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [2.6.0] - 2023-10-27
+### Added
+- [NCL-6708] Add /version endpoint 
+- Add OTEL to scala and pme provider
+- [NCL-6947] Specify upstream ref commit id and if present in upstream 
+- [NCL-8049] Allow users with certain realm roles only 
+
 ## [2.5.1] - 2023-06-21
 ### Added
 - Ability to specify Kafka SASL_MECHANISM
