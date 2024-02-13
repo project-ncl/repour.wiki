@@ -3,6 +3,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
+
+## [2.6.2] - 2024-02-13
+### Added
+- Configuration to restrict who can access Repour urls based on the role of the authenticated user
+
 ## [2.6.1] - 2023-11-07
 ### Removed
 - [NCL-8049] Allow users with certain realm roles only *removed* since we're not ready yet :(
