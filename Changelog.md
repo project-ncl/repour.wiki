@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [2.7.3] - 2024-04-25 
+### Changed
+- [NCL-8676] Allow developers to create new tags when protecting them
+
+## [2.7.2] - 2024-04-08
+### Added
+- Cache GIT_SHA value for the info page
+
 ## [2.7.0] - 2024-03-07
 ### Added
 - [NCL-8253,NCL-8384,NCL-8044] Gitlab support
