@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [3.0.0] - 2024-06-10
+### Fixed
+- [NCL-8697]: Fix deprecation warnings at repour tests
+- [NCLSUP-1069]: Alignment tries to overwrite build-unrelated tags
+
+### Changed
+- Update to Python 3.11 as minimum
+
 ## [2.7.4] - 2024-05-16
 ### Added
 - [NCL-8683] Do not set default branch protection for group
