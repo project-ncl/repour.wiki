@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [3.0.1] - 2024-xx-xx
 ### Fixed
 - [NCL-8805]: Make subgroup search case-insensitive to avoid crash in new repo creation
+- [NCL-8900]: Fix search for existing repository - use path instead of human readble name when composing complete path
 
 ## [3.0.0] - 2024-06-10
 ### Fixed
