@@ -4,10 +4,27 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## [3.0.1] - 2024-xx-xx
+## [3.0.5] - 2025-03-07
+### Added
+- [NCLSUP-1239] Add support for git lfs
+
+## [3.0.4] - 2024-11-29
+### Fixed
+- Fix deprecation warning and disappearance of asyncio.Task.all_tasks
+
+## [3.0.3] - 2024-11-21
+### Fixed
+- [NCLSUP-1136] Gitlab could not create repository containing dash `-`
+
+## [3.0.2] - 2024-11-07
+### Fixed
+- [NCLSUP-1166] Allow user to override the value of adjust delay seconds
+
+## [3.0.1] - 2024-11-06
 ### Fixed
 - [NCL-8805]: Make subgroup search case-insensitive to avoid crash in new repo creation
 - [NCL-8900]: Fix search for existing repository - use path instead of human readble name when composing complete path
+- [NCLSUP-1166] Add delay before running alignment
 
 ## [3.0.0] - 2024-06-10
 ### Fixed
